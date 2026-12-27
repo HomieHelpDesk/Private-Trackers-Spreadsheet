@@ -86,16 +86,6 @@
       "type": "TV, PC, Books, Console, Movies, Audio, XXX"
     },
     {
-      "name": "alingPT",
-      "description": "alingPT is a CHINESE Private Torrent Tracker for MOVIES / TV",
-      "type": "TV, Movies"
-    },
-    {
-      "name": "alingPT (API)",
-      "description": "alingPT is a CHINESE Private Torrent Tracker for MOVIES / TV",
-      "type": "TV, Movies"
-    },
-    {
       "name": "Amigos Share Club",
       "description": "Amigos Share Club (ASC) is a BRAZILIAN Private Torrent Tracker for MOVIES / TV / GENERAL",
       "type": "Movies, General, Books, PC, TV, Audio, Console, XXX"
@@ -154,11 +144,6 @@
       "name": "AsianDVDClub",
       "description": "AsianDVDClub (ADC) is a Private Torrent Tracker for ASIAN DVD and BluRay",
       "type": "TV, Movies, General, Audio"
-    },
-    {
-      "name": "AstraTorrent",
-      "description": "AstraTorrent is a FRENCH Private Torrent Tracker for MOVIES / TV / GENERAL",
-      "type": "Movies, TV, PC, Audio, Books"
     },
     {
       "name": "Audiences",
@@ -269,6 +254,11 @@
       "name": "Blutopia (API)",
       "description": "Blutopia (BLU) is a Private Torrent Tracker for HD MOVIES / TV",
       "type": "Movies, General, TV, Audio"
+    },
+    {
+      "name": "BookVault (API)",
+      "description": "BookVault is a Private Torrent Tracker for EBOOKS and AUDIOBOOKS",
+      "type": "Books, Audio"
     },
     {
       "name": "Boxing Torrents",
@@ -536,11 +526,6 @@
       "type": "Movies, TV, Audio, PC, Console, Books, XXX, General"
     },
     {
-      "name": "F1Carreras (API)",
-      "description": "F1Carreras is a SPANISH Private Torrent Tracker for Motor Racing TV Releases",
-      "type": "Movies, TV"
-    },
-    {
       "name": "FANO.IN",
       "description": "Fano.in is a LATVIAN Private Torrent Tracker for 0DAY / GENERAL",
       "type": "Movies, TV, PC, Audio, Books, Console, General, XXX"
@@ -628,7 +613,7 @@
     {
       "name": "Golden Gate (GG)",
       "description": "Golden Gate (GG) is a Private GERMAN tracker for MOVIES / TV / GENERAL",
-      "type": "Movies, TV, Books, Audio, Console, PC, XXX"
+      "type": "Movies, TV, Books, Audio, XXX, Console, PC"
     },
     {
       "name": "HaiDan",
@@ -676,19 +661,14 @@
       "type": "Movies, TV, Audio, XXX, PC, General"
     },
     {
+      "name": "HD-Torrents (2FA)",
+      "description": "HD-Torrents (HDT) is a Private Torrent Tracker for HD MOVIES / TV / MUSIC / 3X. This indexer uses cookie login for 2FA.",
+      "type": "Movies, Audio, TV, XXX"
+    },
+    {
       "name": "HD-UNiT3D (API)",
       "description": "HD-UNiT3D is a Private Torrent Tracker for HD MOVIES / TV",
       "type": "Movies, TV, Audio"
-    },
-    {
-      "name": "HDBao",
-      "description": "HDBao is a CHINESE Private Torrent Tracker for MOVIES / TV / GENERAL",
-      "type": "TV, Movies, Audio, Books, General"
-    },
-    {
-      "name": "HDBao (API)",
-      "description": "HDBao is a CHINESE Private Torrent Tracker for MOVIES / TV / GENERAL",
-      "type": "TV, Movies, Audio, Books, General"
     },
     {
       "name": "HDCiTY",
@@ -1091,6 +1071,11 @@
       "type": "TV, Movies, Audio, General"
     },
     {
+      "name": "NovaHD (API)",
+      "description": "NovaHD is a CHINESE Private Torrent Tracker for MOVIES / TV / GENERAL",
+      "type": "TV, Movies, Audio, General"
+    },
+    {
       "name": "OKPT",
       "description": "OKPT is a CHINESE Private Torrent Tracker for MOVIES / TV / MUSIC / GENERAL",
       "type": "Movies, TV, Books, Audio, Console, PC, General, XXX"
@@ -1164,6 +1149,11 @@
       "name": "Peers.FM",
       "description": "Peers.FM is a RUSSIAN Private Torrent Tracker for MOVIES / TV / GENERAL",
       "type": "TV, PC, Movies, General, XXX, Audio, Books"
+    },
+    {
+      "name": "pepetorrent",
+      "description": "pepetorrent is a FRENCH Private Torrent Tracker for MOVIES / TV / GENERAL",
+      "type": "Console, Movies, Audio, PC, TV, XXX, Books, General"
     },
     {
       "name": "PhoenixPT (凤凰PT)",
@@ -1271,16 +1261,6 @@
       "type": "General, Movies, TV, Audio"
     },
     {
-      "name": "PTSKIT",
-      "description": "PTSKIT is a CHINESE Private Torrent Tracker for MOVIES / TV / GENERAL",
-      "type": "TV, Movies, Audio, General, XXX"
-    },
-    {
-      "name": "PTSKIT (API)",
-      "description": "PTSKIT is a CHINESE Private Torrent Tracker for MOVIES / TV / GENERAL",
-      "type": "TV, Movies, Audio, General, XXX"
-    },
-    {
       "name": "PTTey",
       "description": "PTTey is a CHINESE Private Torrent Tracker for MOVIES / TV / GENERAL",
       "type": "Movies, TV, Audio, General"
@@ -1289,6 +1269,11 @@
       "name": "PTTime",
       "description": "PTTime is a ratioless CHINESE Private Torrent Tracker for HD MOVIES / TV / GENERAL",
       "type": "Movies, TV, PC, Audio, General, XXX"
+    },
+    {
+      "name": "PTYING (樱花)",
+      "description": "PTYING (樱花) is a CHINESE Private Torrent Tracker for MOVIES / TV / GENERAL",
+      "type": "Movies, TV, Audio, General"
     },
     {
       "name": "PTzone",
@@ -1521,9 +1506,9 @@
       "type": "Movies, TV, Audio, Console, PC"
     },
     {
-      "name": "SportsHD (API)",
-      "description": " SportsHD is a Private Torrent Tracker for SPORTS",
-      "type": "TV"
+      "name": "StageAbove (API)",
+      "description": "StageAbove (PTSKIT) is a CHINESE Private Torrent Tracker for MOVIES / TV / GENERAL",
+      "type": "TV, Audio, Movies, Books, Console, General"
     },
     {
       "name": "Stellarwinds",
@@ -1794,6 +1779,11 @@
       "name": "VietMediaF",
       "description": "VietMediaF is a VIETNAMESE Private Torrent Tracker for MOVIES / TV",
       "type": "Movies, TV, Audio, Books, General"
+    },
+    {
+      "name": "vultu",
+      "description": "vultu is a BRAZILIAN Private Torrent Tracker for MOVIES / TV / ANIME / GAMES / MUSIC",
+      "type": "Movies, Audio, PC, TV"
     },
     {
       "name": "White Angel",
